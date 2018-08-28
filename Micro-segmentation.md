@@ -16,3 +16,4 @@ Nmap Resources
 Microsoft Resources
 * [Kill Laternal Movement](https://blogs.technet.microsoft.com/pie/2018/04/01/use-this-free-tool-to-kill-lateral-movement-and-no-this-is-not-about-laps/)
 * [Ignite - Microsoft Firewall Demystifyed](https://channel9.msdn.com/Events/Ignite/New-Zealand-2016/M377)
+* [TCPView](https://docs.microsoft.com/en-us/sysinternals/downloads/tcpview)
