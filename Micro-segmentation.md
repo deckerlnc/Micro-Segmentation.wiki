@@ -11,7 +11,7 @@ Vmware Resources
 
 
 Nmap Resources
-*
+* [Cheat Sheet](https://hackertarget.com/nmap-cheatsheet-a-quick-reference-guide/)
 
 Microsoft Resources
 * [Kill Laternal Movement](https://blogs.technet.microsoft.com/pie/2018/04/01/use-this-free-tool-to-kill-lateral-movement-and-no-this-is-not-about-laps/)
