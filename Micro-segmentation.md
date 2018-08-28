@@ -8,6 +8,7 @@ Cisco Resources
 * [Roger Perkins - Private VLANS explained](https://www.rogerperkin.co.uk/cisco/switching/private-vlans-explained/)
 
 Vmware Resources
+* [NSX](https://www.vmware.com/products/nsx.html)
 
 
 Nmap Resources
