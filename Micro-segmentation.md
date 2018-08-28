@@ -19,4 +19,4 @@ Microsoft Resources
 * [TCPView](https://docs.microsoft.com/en-us/sysinternals/downloads/tcpview)
 
 CSC Related
-[Top 20 Controls](https://www.optiv.com/blog/top-20-cis-critical-security-controls-csc-through-the-eyes-of-a-hacker-csc-9)
+* [Top 20 Controls](https://www.optiv.com/blog/top-20-cis-critical-security-controls-csc-through-the-eyes-of-a-hacker-csc-9)
