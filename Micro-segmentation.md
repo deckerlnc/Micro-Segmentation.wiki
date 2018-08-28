@@ -17,3 +17,6 @@ Microsoft Resources
 * [Kill Laternal Movement](https://blogs.technet.microsoft.com/pie/2018/04/01/use-this-free-tool-to-kill-lateral-movement-and-no-this-is-not-about-laps/)
 * [Ignite - Microsoft Firewall Demystifyed](https://channel9.msdn.com/Events/Ignite/New-Zealand-2016/M377)
 * [TCPView](https://docs.microsoft.com/en-us/sysinternals/downloads/tcpview)
+
+CSC Related
+[Top 20 Controls](https://www.optiv.com/blog/top-20-cis-critical-security-controls-csc-through-the-eyes-of-a-hacker-csc-9)
