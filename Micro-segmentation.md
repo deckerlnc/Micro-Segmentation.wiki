@@ -22,3 +22,6 @@ Microsoft Resources
 
 CSC Related
 * [Top 20 Controls](https://www.optiv.com/blog/top-20-cis-critical-security-controls-csc-through-the-eyes-of-a-hacker-csc-9)
+
+Humor
+* [Lack of Segmentation Disturbing](https://www.bishopfox.com/blog/2016/12/star-wars-i-find-your-lack-of-segmentation-disturbing/)
