@@ -9,6 +9,7 @@ Cisco Resources
 
 Vmware Resources
 * [NSX](https://www.vmware.com/products/nsx.html)
+* [2018 Adaptive Microsegmentation](https://www.networkworld.com/article/3301298/security/vmware-sharpens-security-focus-with-vsphere-platinum-adaptive-micro-segmentation.html)
 
 
 Nmap Resources
